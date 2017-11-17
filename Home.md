@@ -5,10 +5,4 @@ My goal of writing lvl_builder is to let users don't worry about the calculation
 
 Still thinking about the input job is too tedious? I have another small program, NNDCparser, which can turn the data at the NNDC website into the input file format for 'lvl_builder' so that you can have a plot in just a second. Of course, the presentation will be raw, but the adjustment is very quick. 
 
-# How to run
-
-Since lvl_builder uses xmgrace to plot, and hence xmgrace need to be installed. This script works for both Python2.7 or Python3.X. <br>
-**./lvl_builder inputfile [fine_control_paramter_file] [ouput]** <br>
-The "fine_control_paramter_file" and "output" are optional arguments. 
-The default output is postscript (.ps) format. 
  
