@@ -1,4 +1,4 @@
-# 'lvl_builder' Program Introduction 
+# lvl_builder Program Introduction 
 lvl_builder is a python script to build an energy level scheme that is normally used in the nuclear physics. There are several good plotting tools already for energy level scheme, such as a Mathematica plug-in LevelScheme, and well-known Radware program. So...what's new for this lvl_builder program? OK, there are several useful features.
 
 My goal of writing lvl_builder is to let users don't worry about the calculations or arrangement. (I wish to make the plotting a fun and easy task). The spirit of lvl-builder is similar to using Latex, one just inputs very minimal information for level and gamma, and the program does all the hard work for you. Meanwhile, the lvl_builder uses the xmgrace, one of very popular and powerful scientific tool, as the rendering tool, and so user can get the full control of "ALL" the details.
